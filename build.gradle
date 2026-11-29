@@ -23,3 +23,11 @@ task customCleanUp(type: Delete) {
 }
 
 tasks.clean.dependsOn(tasks.customCleanUp)
+
+
+task groundTruth(type: JavaExec) {
+    dependsOn classes
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass = 'project.GroundTruth'
+    workingDir = projectDir
+}

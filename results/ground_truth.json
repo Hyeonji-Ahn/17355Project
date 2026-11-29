@@ -1,0 +1,32 @@
+{
+  "range": [-10, 10],
+  "probes": [
+    {"program": "BR01", "group": "branches", "probe": "q1", "sign": "TOP", "runs": 21, "crashes": 0, "values": [-1, 1]},
+    {"program": "BR02", "group": "branches", "probe": "q1", "sign": "POS", "runs": 21, "crashes": 0, "values": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]},
+    {"program": "BR03", "group": "branches", "probe": "q1", "sign": "TOP", "runs": 21, "crashes": 0, "values": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]},
+    {"program": "BR04", "group": "branches", "probe": "q1", "sign": "ZERO", "runs": 21, "crashes": 0, "values": [0]},
+    {"program": "BR04", "group": "branches", "probe": "q2", "sign": "ZERO", "runs": 21, "crashes": 0, "values": [0]},
+    {"program": "BR05", "group": "branches", "probe": "q1", "sign": "TOP", "runs": 21, "crashes": 0, "values": [0, 3]},
+    {"program": "BR06", "group": "branches", "probe": "q1", "sign": "POS", "runs": 21, "crashes": 0, "values": [3, 4]},
+    {"program": "BR07", "group": "branches", "probe": "q1", "sign": "POS", "runs": 21, "crashes": 0, "values": [1, 2]},
+    {"program": "BR08", "group": "branches", "probe": "q1", "sign": "TOP", "runs": 441, "crashes": 0, "values": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]},
+    {"program": "BR09", "group": "branches", "probe": "q1", "sign": "NEG", "runs": 21, "crashes": 0, "values": [-10, -8, -6, -4]},
+    {"program": "BR10", "group": "branches", "probe": "q1", "sign": "POS", "runs": 21, "crashes": 0, "values": [1, 4, 9, 16, 25, 36, 49, 64, 81, 100]},
+    {"program": "SL01", "group": "straight-line", "probe": "q1", "sign": "POS", "runs": 21, "crashes": 0, "values": [5]},
+    {"program": "SL01", "group": "straight-line", "probe": "q2", "sign": "POS", "runs": 21, "crashes": 0, "values": [8]},
+    {"program": "SL02", "group": "straight-line", "probe": "q1", "sign": "TOP", "runs": 21, "crashes": 0, "values": [0, 1, 4, 9, 16, 25, 36, 49, 64, 81, 100]},
+    {"program": "SL03", "group": "straight-line", "probe": "q1", "sign": "POS", "runs": 21, "crashes": 0, "values": [1, 2, 5, 10, 17, 26, 37, 50, 65, 82, 101]},
+    {"program": "SL04", "group": "straight-line", "probe": "q1", "sign": "ZERO", "runs": 21, "crashes": 0, "values": [0]},
+    {"program": "SL05", "group": "straight-line", "probe": "q1", "sign": "NEG", "runs": 21, "crashes": 0, "values": [-21]},
+    {"program": "SL05", "group": "straight-line", "probe": "q2", "sign": "NEG", "runs": 21, "crashes": 0, "values": [-10]},
+    {"program": "SL06", "group": "straight-line", "probe": "q1", "sign": "POS", "runs": 21, "crashes": 0, "values": [10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]},
+    {"program": "SL07", "group": "straight-line", "probe": "q1", "sign": "ZERO", "runs": 21, "crashes": 0, "values": [0]},
+    {"program": "SL07", "group": "straight-line", "probe": "q2", "sign": "POS", "runs": 21, "crashes": 0, "values": [4]},
+    {"program": "SL08", "group": "straight-line", "probe": "q1", "sign": "TOP", "runs": 441, "crashes": 0, "values": [-100, -90, -81, -80, -72, -70, -64, -63, -60, -56, -54, -50, -49, -48, -45, -42, -40, -36, -35, -32, -30, -28, -27, -25, -24, -21, -20, -18, -16, -15, -14, -12, -10, -9, -8, -7, -6, -5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 15, 16, 18, 20, 21, 24, 25, 27, 28, 30, 32, 35, 36, 40, 42, 45, 48, 49, 50, 54, 56, 60, 63, 64, 70, 72, 80, 81, 90, 100]},
+    {"program": "SL08", "group": "straight-line", "probe": "q2", "sign": "ZERO", "runs": 441, "crashes": 0, "values": [0]},
+    {"program": "SL09", "group": "straight-line", "probe": "q1", "sign": "NEG", "runs": 21, "crashes": 0, "values": [-2]},
+    {"program": "SL09", "group": "straight-line", "probe": "q2", "sign": "POS", "runs": 21, "crashes": 0, "values": [4]},
+    {"program": "SL10", "group": "straight-line", "probe": "q1", "sign": "POS", "runs": 21, "crashes": 0, "values": [3]},
+    {"program": "SL10", "group": "straight-line", "probe": "q2", "sign": "ZERO", "runs": 21, "crashes": 0, "values": [0]}
+  ]
+}
