@@ -1,0 +1,32 @@
+{
+  "tool": "hw5-sign",
+  "answers": [
+    {"program": "BR01", "probe": "q1", "answer": "TOP", "line": 13},
+    {"program": "BR02", "probe": "q1", "answer": "TOP", "line": 13},
+    {"program": "BR03", "probe": "q1", "answer": "TOP", "line": 13},
+    {"program": "BR04", "probe": "q1", "answer": "TOP", "line": 11},
+    {"program": "BR04", "probe": "q2", "answer": "TOP", "line": 13},
+    {"program": "BR05", "probe": "q1", "answer": "TOP", "line": 11},
+    {"program": "BR06", "probe": "q1", "answer": "POS", "line": 13},
+    {"program": "BR07", "probe": "q1", "answer": "TOP", "line": 17},
+    {"program": "BR08", "probe": "q1", "answer": "TOP", "line": 13},
+    {"program": "BR09", "probe": "q1", "answer": "TOP", "line": 11},
+    {"program": "BR10", "probe": "q1", "answer": "TOP", "line": 11},
+    {"program": "SL01", "probe": "q1", "answer": "POS", "line": 9},
+    {"program": "SL01", "probe": "q2", "answer": "POS", "line": 10},
+    {"program": "SL02", "probe": "q1", "answer": "TOP", "line": 8},
+    {"program": "SL03", "probe": "q1", "answer": "TOP", "line": 9},
+    {"program": "SL04", "probe": "q1", "answer": "TOP", "line": 8},
+    {"program": "SL05", "probe": "q1", "answer": "NEG", "line": 12},
+    {"program": "SL05", "probe": "q2", "answer": "TOP", "line": 13},
+    {"program": "SL06", "probe": "q1", "answer": "TOP", "line": 8},
+    {"program": "SL07", "probe": "q1", "answer": "ZERO", "line": 10},
+    {"program": "SL07", "probe": "q2", "answer": "POS", "line": 11},
+    {"program": "SL08", "probe": "q1", "answer": "TOP", "line": 8},
+    {"program": "SL08", "probe": "q2", "answer": "TOP", "line": 10},
+    {"program": "SL09", "probe": "q1", "answer": "TOP", "line": 10},
+    {"program": "SL09", "probe": "q2", "answer": "TOP", "line": 12},
+    {"program": "SL10", "probe": "q1", "answer": "TOP", "line": 10},
+    {"program": "SL10", "probe": "q2", "answer": "TOP", "line": 14}
+  ]
+}

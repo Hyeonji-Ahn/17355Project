@@ -49,7 +49,7 @@ public class IntraSignAnalysis extends ForwardFlowAnalysis<Unit, Sigma> {
         this(new ExceptionalUnitGraph(ctx.fn.getActiveBody()), ctx, sigma_i);
     }
 
-    IntraSignAnalysis(UnitGraph graph, Context ctx, Sigma sigma_i) {
+    public IntraSignAnalysis(UnitGraph graph, Context ctx, Sigma sigma_i) {
         super(graph);
         this.ctx = ctx;
         this.sigma_i = sigma_i;

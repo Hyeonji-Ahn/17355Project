@@ -31,3 +31,10 @@ task groundTruth(type: JavaExec) {
     mainClass = 'project.GroundTruth'
     workingDir = projectDir
 }
+
+task staticAnalysis(type: JavaExec) {
+    dependsOn classes
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass = 'project.StaticRunner'
+    workingDir = projectDir
+}

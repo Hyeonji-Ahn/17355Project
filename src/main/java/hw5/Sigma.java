@@ -13,7 +13,7 @@ public class Sigma {
     /**
      * Abstract values
      */
-    enum L {
+    public enum L {
         Top, Bottom, N, P, Z
     }
 
