@@ -3,3 +3,6 @@
 /build/
 /sootOutput/
 /bin/
+.env
+__pycache__/
+/results/
